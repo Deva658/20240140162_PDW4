@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas PDW4 - 20240140162</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* INTERNAL CSS */
+        p {
+            text-align: justify;
+            line-height: 1.6;
+            color: #d1d5db;
+        }
+
+        .deskripsi-gambar {
+            font-size: 14px;
+            font-style: italic;
+            text-align: center;
+            color: #fbbf24; 
+            margin-top: 10px;
+        }
+
+        /* Gaya tambahan untuk tombol agar selaras dengan tema */
+        button {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            background-color: #fbbf24;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1 onclick="show()" style="color: #fbbf24; text-align: center; text-transform: uppercase; cursor: pointer;">
+            Sang Kultivator Sejati
+        </h1>
+
+        <p>
+            Izzul Maulana Haqqi atau yang kerap dipanggil Ijul, merupakan salah satu mahasiswa dari Universitas Muhammadiyah Yogyakarta.
+            Ia berkuliah di UMY dengan jurusan yang diambil adalah Teknologi Informasi dari Fakultas Teknik.
+            Dan sekarang ia sudah menempuh kuliahnya hingga semester 4.
+        </p>
+
+        <p id="tanggal" style="text-align: center; font-weight: bold; color: #fbbf24;"></p>
+
+        <img src="ijul.jpeg" alt="Izzul sedang tidur">
+
+        <p class="deskripsi-gambar">
+            Gambar di atas menunjukkan Izzul yang sedang tertidur di kost temannya yang bernama Depa.
+        </p>
+
+        <button onclick="tampil()">Klik Untuk Claim Voucher!</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

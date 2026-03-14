@@ -1,0 +1,35 @@
+/* File ini mengatur tata letak (layout) dan gaya utama halaman secara keseluruhan.*/
+
+body {
+    margin: 0; 
+    display: flex; 
+    min-height: 100vh; 
+    justify-content: center; 
+    align-items: center; 
+    background-color: #0b0e1a; 
+    font-family: Arial, sans-serif;
+    padding: 20px 0;
+}
+
+.card {
+    padding: 30px; 
+    width: 500px; 
+    /* Warna latar belakang kotak konten */
+    background-color: #1c223e; 
+    /* Mengatur sudut kotak agar melengkung */
+    border-radius: 15px; 
+    /* Memberikan garis tepi pada kotak */
+    border: 2px solid #4e5d94; 
+    /* Warna teks default di dalam kotak */
+    color: white; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+img {
+    /* Mengatur lebar gambar */
+    width: 60%; 
+    display: block;
+    /* margin-left & margin-right: auto inilah yang membuat gambar ke tengah */
+    margin: 20px auto; 
+    border-radius: 8px;
+}
